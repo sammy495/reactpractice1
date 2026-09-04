@@ -89,7 +89,8 @@ const App = () => {
       {
         jobs.map(function (ele, idx) {
           return <div key={idx}>
-            <Card key logo={ele.logo} company={ele.company} post={ele.posted} pay={ele.pay} jobType={ele.jobType} />
+            {/* The wrapper already has the list key; a bare key prop is invalid JSX. */}
+            <Card logo={ele.logo} company={ele.company} post={ele.posted} pay={ele.pay} jobType={ele.jobType} />
           </div>
         })
       }
